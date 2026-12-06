@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — SafeHTTPS</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1d1d1f;
+      --muted: #6e6e73;
+      --card: #f5f5f7;
+      --border: #d2d2d7;
+      --accent: #0071e3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111113;
+        --fg: #f5f5f7;
+        --muted: #a1a1a6;
+        --card: #1c1c1e;
+        --border: #38383a;
+        --accent: #2997ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem 4rem;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      background: var(--bg);
+      color: var(--fg);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      margin-bottom: 0.25rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+    }
+    .summary {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    ul {
+      padding-left: 1.25rem;
+    }
+    li {
+      margin-bottom: 0.4rem;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">SafeHTTPS &middot; Effective Date: December 6, 2026</p>
+
+    <div class="summary">
+      <strong>In short:</strong> SafeHTTPS does not collect, track, sell, or transmit your browsing history or personal data. Everything runs locally on your device.
+    </div>
+
+    <h2>1. Overview</h2>
+    <p>
+      SafeHTTPS (&ldquo;the App&rdquo;) is a Safari Web Extension and companion app for iPhone, iPad, Mac, and Apple Vision Pro developed by Red Arrow Apps (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;). We built SafeHTTPS to protect your privacy by automatically upgrading unencrypted <code>http://</code> connections to <code>https://</code>.
+    </p>
+
+    <h2>2. Data We Do Not Collect</h2>
+    <p>SafeHTTPS does <strong>not</strong> collect, store, or transmit:</p>
+    <ul>
+      <li>Your browsing history, visited URLs, or search queries.</li>
+      <li>Page contents, form inputs, cookies, or credentials.</li>
+      <li>Personal identifiers, device identifiers, or IP addresses.</li>
+      <li>Usage analytics, crash telemetry, or advertising data.</li>
+    </ul>
+    <p>
+      The Safari extension uses Apple&rsquo;s <code>declarativeNetRequest</code> API to upgrade requests directly inside Safari without reading webpage content. We do not operate any backend servers, analytics services, or third-party tracking SDKs.
+    </p>
+
+    <h2>3. Data Stored Locally on Your Device</h2>
+    <p>To function, SafeHTTPS stores only your preferences and aggregate counters locally on your device (via extension storage and an Apple App Group container shared between the app, extension, widgets, and system controls):</p>
+    <ul>
+      <li>Whether HTTPS upgrading is enabled or paused.</li>
+      <li>Whether Strict Mode is enabled.</li>
+      <li>Your list of per-site exception hostnames (sites you explicitly allow over HTTP).</li>
+      <li>Aggregate upgrade and fallback counters (numbers only, with no URLs attached).</li>
+    </ul>
+    <p>
+      You can clear your site exceptions or delete the app at any time to remove all locally stored data.
+    </p>
+
+    <h2>4. Optional iCloud Sync</h2>
+    <p>
+      If you enable iCloud Sync (or have iCloud enabled for the app on your Apple devices), SafeHTTPS uses Apple&rsquo;s iCloud Key-Value Storage (<code>NSUbiquitousKeyValueStore</code>) to sync your settings (enabled state, Strict Mode preference, and site exception list) across devices signed into your Apple Account.
+    </p>
+    <p>
+      This data is stored and encrypted by Apple within your personal iCloud account under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple&rsquo;s Privacy Policy</a>. We have no access to your iCloud data.
+    </p>
+
+    <h2>5. App Store Purchases</h2>
+    <p>
+      SafeHTTPS is distributed as a paid app on the Apple App Store. All billing and payment processing is handled exclusively by Apple. We never receive your payment details, billing address, or Apple Account information.
+    </p>
+
+    <h2>6. Children&rsquo;s Privacy</h2>
+    <p>
+      Because SafeHTTPS does not collect any personal information from any user, it does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy, please contact us at
+      <a href="mailto:support@redarrowapps.com">support@redarrowapps.com</a>.
+    </p>
+
+    <footer>
+      <p>&copy; 2026 Red Arrow Apps. All rights reserved. &middot; <a href="terms-and-conditions.html">Terms &amp; Conditions</a></p>
+    </footer>
+  </main>
+</body>
+</html>
