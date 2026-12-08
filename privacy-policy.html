@@ -84,7 +84,7 @@
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="meta">SafeHTTPS &middot; Effective Date: December 6, 2026</p>
+    <p class="meta">SafeHTTPS &middot; Effective Date: December 7, 2026</p>
 
     <div class="summary">
       <strong>In short:</strong> SafeHTTPS does not collect, track, sell, or transmit your browsing history or personal data. Everything runs locally on your device.
@@ -92,7 +92,7 @@
 
     <h2>1. Overview</h2>
     <p>
-      SafeHTTPS (&ldquo;the App&rdquo;) is a Safari Web Extension and companion app for iPhone, iPad, Mac, and Apple Vision Pro developed by Red Arrow Apps (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;). We built SafeHTTPS to protect your privacy by automatically upgrading unencrypted <code>http://</code> connections to <code>https://</code>.
+      SafeHTTPS (&ldquo;the App&rdquo;) is a Safari Web Extension and companion app for iPhone, iPad, Mac, and Apple Vision Pro developed by Red Arrow Apps (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;). We built SafeHTTPS to protect your privacy by automatically upgrading unencrypted <code>http://</code> connections to <code>https://</code> and optionally blocking ads and ad trackers locally in Safari.
     </p>
 
     <h2>2. Data We Do Not Collect</h2>
@@ -104,14 +104,15 @@
       <li>Usage analytics, crash telemetry, or advertising data.</li>
     </ul>
     <p>
-      The Safari extension uses Apple&rsquo;s <code>declarativeNetRequest</code> API to upgrade requests directly inside Safari without reading webpage content. We do not operate any backend servers, analytics services, or third-party tracking SDKs.
+      The Safari extension uses Apple&rsquo;s <code>declarativeNetRequest</code> API to upgrade requests and block known ad/tracker subresources directly inside Safari without reading webpage content. If you enable &ldquo;Hide empty ad spaces&rdquo; and grant website access in Safari, cosmetic CSS and DOM cleanup run strictly on-device to collapse leftover ad containers without collecting or transmitting any page data. We do not operate any backend servers, analytics services, or third-party tracking SDKs.
     </p>
 
     <h2>3. Data Stored Locally on Your Device</h2>
     <p>To function, SafeHTTPS stores only your preferences and aggregate counters locally on your device (via extension storage and an Apple App Group container shared between the app, extension, widgets, and system controls):</p>
     <ul>
       <li>Whether HTTPS upgrading is enabled or paused.</li>
-      <li>Whether Strict Mode is enabled.</li>
+      <li>Whether Strict Mode, Automatic Fallback, and HTTP page notes are enabled.</li>
+      <li>Whether Ad Blocker (&ldquo;Block ads&rdquo;) and &ldquo;Hide empty ad spaces&rdquo; are enabled.</li>
       <li>Your list of per-site exception hostnames (sites you explicitly allow over HTTP).</li>
       <li>Aggregate upgrade and fallback counters (numbers only, with no URLs attached).</li>
     </ul>

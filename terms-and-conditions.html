@@ -77,7 +77,7 @@
 <body>
   <main>
     <h1>Terms &amp; Conditions</h1>
-    <p class="meta">SafeHTTPS &middot; Effective Date: December 6, 2026</p>
+    <p class="meta">SafeHTTPS &middot; Effective Date: December 7, 2026</p>
 
     <h2>1. Acceptance of Terms</h2>
     <p>
@@ -99,11 +99,12 @@
 
     <h2>4. Intended Use and Limitations</h2>
     <p>
-      SafeHTTPS attempts to upgrade unencrypted <code>http://</code> web requests to <code>https://</code> in Safari and provides optional Strict Mode warnings and per-site exceptions. However:
+      SafeHTTPS attempts to upgrade unencrypted <code>http://</code> web requests to <code>https://</code> in Safari, provides optional Strict Mode warnings and per-site exceptions, and offers optional ad and tracker blocking (including hiding empty ad containers when website access is granted). However:
     </p>
     <ul>
       <li>Not all websites support HTTPS. In Automatic Fallback mode, SafeHTTPS may fall back to HTTP if an HTTPS connection fails.</li>
       <li>Local/private-network addresses and captive-portal checks are excluded from upgrading so local devices and Wi-Fi login pages continue to work.</li>
+      <li>Ad blocking relies on curated blocklists and optional on-page container cleanup; SafeHTTPS does not guarantee that all advertisements will be blocked or that hiding ad containers will never affect a site&rsquo;s layout.</li>
       <li>SafeHTTPS is a browsing helper and does not guarantee complete security against network attacks, malicious websites, or misconfigured server certificates.</li>
     </ul>
 
